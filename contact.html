@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link rel="stylesheet" href="Style.CSS">
+</head>
+<body>
+    
+ <nav class="navbar">
+        <span class="Logo"> My Page</span>
+        <div class="nav links"> 
+            
+            
+    <a href="Index.html" class="nav-link">Home</a>
+  <a href="about.html" class="nav-link">About</a>
+  <a href="projects.html" class="nav-link">Projects</a>
+  <a href="contact.html" class="nav-link active">Contact</a>
+    </div>
+  
+</nav> 
+
+ <p><a href="#C1">CONTACT</a></p>
+   <p><a href="C2">EMAIL</a></p>
+   <p><a href="C3">LOCATION</a></p>
+
+   <h2 id="C1">Contact</h2>
+   <p>+27 71 711 2333</p>
+   <p>+27 83 949 6715</p>
+
+   <h2 id="2">Email</h2>
+   <p>lucymoagi46@gmail</p>
+
+   <h2 id="C3">Location</h2>
+   <p>224c President Mbeki</p>
+
+   </main>
+
+ <section id="contact">
+  <h2>Contact Me</h2>
+  <form id="contactForm">
+    <label for="name">Name</label>
+    <input type="text" id="name" name="name">
+ 
+    <label for="email">Email</label>
+    <input type="email" id="email" name="email">
+ 
+    <label for="topic">Topic</label>
+    <select id="topic" name="topic">
+      <option value="general">General question</option>
+      <option value="project">Project idea</option>
+      <option value="feedback">Feedback</option>
+    </select>
+ 
+    <label for="message">Message</label>
+    <textarea id="message" name="message" rows="4"></textarea>
+ 
+    <button type="submit">Send</button>
+  </form>
+  <p id="formMessage" role="status"></p>
+</section>
+
+<script src="script.js"></script>
+</body>
+</html>
